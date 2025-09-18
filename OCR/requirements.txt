@@ -1,0 +1,7 @@
+Pillow
+numpy
+opencv-python
+pytesseract
+easyocr
+pdf2image
+tk
